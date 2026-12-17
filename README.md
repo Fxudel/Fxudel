@@ -7,7 +7,7 @@ Design-to-code handoffs usually break mobile UX and slow teams down. I own the f
 
 #### Ways I work with teams
 - **Fullstack Support** (450 EUR/day): no dusty PDF audits. I spot real conversion and performance leaks, then ship clean PRs straight into your codebase across UI and server logic.
-- **Scoped Sites, Redesigns & UX Audit ** (fixed quote): custom light/dark design systems, WCAG AA contrast, solid fullstack architecture, Cloudflare Edge speed, and technical SEO baked in from day one, consulting UX/UI.
+- **Scoped Sites, Redesigns & UX Audit** (fixed quote): custom light/dark design systems, WCAG AA contrast, solid fullstack architecture, Cloudflare Edge speed, and technical SEO baked in from day one, consulting UX/UI.
 - **Practical AI & Automation**: targeted workflows (lead intake, triage, structured drafts, API glue) built to save real weekly hours without stack bloat.
 
 #### Core stack
