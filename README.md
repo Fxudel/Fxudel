@@ -13,7 +13,7 @@ Design-to-code handoffs usually break mobile UX and slow teams down. I own the f
 
 #### Selected live work
 - **FAUG Portfolio & UX Audit Funnel**: [faug.fr](https://faug.fr) ([faug.fr/audit](https://faug.fr/audit))
-- **Local Nonprofit Website Redesign (Bouches-du-Rhône)**: rebuilt an existing local association site for mobile clarity, fast navigation, and WCAG AA accessibility.
+- **La Recyclerie Salonaise**: [recycleriesalonaise.fr](https://recycleriesalonaise.fr/) (local association site rebuilt for mobile clarity, fast navigation, and WCAG AA accessibility).
 - **PromoDev (Full-stack)**: built a Node.js logging pipeline that cut client bug triage time by 80%, alongside Vue/Nuxt interfaces and MongoDB reporting optimizations.
 
 #### Core stack
